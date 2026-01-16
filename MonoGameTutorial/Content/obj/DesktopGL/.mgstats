@@ -1,0 +1,2 @@
+Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
+"/home/hriday/Documents/monogame/MonoGameTutorial/Content/images/logo.png","/home/hriday/Documents/monogame/MonoGameTutorial/Content/bin/DesktopGL/images/logo.xnb","TextureProcessor","Texture2DContent",16734,311381,0.3633312

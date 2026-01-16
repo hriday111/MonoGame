@@ -1,0 +1,30 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MonoGameTutorial", "MonoGameTutorial.csproj", "{030BCBF4-A15C-3FF2-ECD1-FD9E6FFE0111}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MonoGameLibrary", "MonoGameLibrary\MonoGameLibrary.csproj", "{0D08CA85-7D51-44F6-B4A9-D9047F6C9FFE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{030BCBF4-A15C-3FF2-ECD1-FD9E6FFE0111}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{030BCBF4-A15C-3FF2-ECD1-FD9E6FFE0111}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{030BCBF4-A15C-3FF2-ECD1-FD9E6FFE0111}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{030BCBF4-A15C-3FF2-ECD1-FD9E6FFE0111}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0D08CA85-7D51-44F6-B4A9-D9047F6C9FFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0D08CA85-7D51-44F6-B4A9-D9047F6C9FFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0D08CA85-7D51-44F6-B4A9-D9047F6C9FFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0D08CA85-7D51-44F6-B4A9-D9047F6C9FFE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {075F36DC-67A4-4C10-A881-B4F7884E367D}
+	EndGlobalSection
+EndGlobal
